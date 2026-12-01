@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Alpha-only R from public/ritm-icon.svg. The launcher supplies both theme colors.
+     Keep the mark inside the adaptive icon safe zone; do not add an opaque background. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <group android:scaleX="0.6666667" android:scaleY="0.6666667"
+        android:translateX="85.33333" android:translateY="85.33333">
+        <path
+            android:pathData="M144,388V124h124a90,90 0,0 1,0 180H144m124,0 116,104"
+            android:fillColor="#00000000"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="48"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+</vector>
