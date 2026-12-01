@@ -6,6 +6,7 @@ Esta cópia mantém a experiência de treino e alimentação da release **1.3.9-
 - [Primeira etapa visual: fundo escuro e cor de destaque](docs/visual-dark-etapa-1.md)
 - [Segunda etapa: atalho da IA e aviso de servidor](docs/visual-dark-etapa-2.md)
 - [Ícone que acompanha a paleta do celular Samsung](docs/icone-paleta-samsung.md)
+- [Novo logo: bíceps escolhido e versão de teste 7](docs/logo-biceps.md)
 - Branch de trabalho: `fabio/pt-br-personal-3`; branch de origem preservada: `personal`.
 - Cópia Android de teste: **RITM Teste BR**, identificador `local.opengym.personal.test`, para coexistir com o aplicativo atual.
 - Instalação e restauração dos dados reais no celular ainda precisam de conferência. Faça backup antes de importar na cópia de teste.

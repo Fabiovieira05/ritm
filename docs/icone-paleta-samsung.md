@@ -2,6 +2,8 @@
 
 Data: 1 de dezembro de 2026. Base: commit `2e5f149`, na branch `fabio/pt-br-personal-3`, derivada de `ritm-v1.3.9-personal.3`. Versão Android de teste: `1.3.9-personal.3.icon-test.6`.
 
+Atualização posterior: Fábio escolheu o bíceps da opção 3. A aplicação do desenho e os recursos atuais estão descritos em [Logo de bíceps — teste 7](logo-biceps.md). O texto abaixo registra a primeira etapa, que ainda usava o R.
+
 ## Resultado esperado
 
 Com a paleta aplicada aos ícones no Android 13 ou superior, um launcher compatível pode pintar o ícone do RITM com as cores escolhidas no telefone. A camada monocromática usa transparência e um símbolo branco; o Android fornece as duas cores finais. Não há cinza ou preto fixo imposto pelo aplicativo.
